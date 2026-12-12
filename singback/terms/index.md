@@ -4,7 +4,7 @@ title: Baraj Labs
 
 # SingBack Terms of Service
 
-**Effective date:** 20 November 2026
+**Effective date:** 12 December 2026
 
 These terms apply to SingBack ("the app"), made by Baraj Labs ("we", "us"). By downloading or using the app, you agree to them. If you don't agree, please don't use the app.
 
@@ -40,7 +40,7 @@ When you share a take, you send it to an app or service you choose, such as a me
 
 ## Changes to the app
 
-We may update SingBack, add or remove features, or stop offering it. Future versions may include advertising; if so, we will update our Privacy Policy before that version is released.
+We may update SingBack, add or remove features, or stop offering it. From version 1.4.0, SingBack shows ads from Google AdMob; our Privacy Policy explains what data that involves and your choices.
 
 ## The app is provided "as is"
 
