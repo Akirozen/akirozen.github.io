@@ -8,7 +8,7 @@ title: Sound Blanket Privacy Policy
 
 Sound Blanket ("the app") is made by Baraj Labs ("we", "us"). This policy explains what happens to your information when you use the app on Android.
 
-**In short:** Sound Blanket has no accounts and no ads, and it doesn't track you. Your mixes and settings stay on your phone. The app connects to the internet for three things only: to download sounds, to receive app updates, and to send anonymous crash reports. None of these includes your name, email address or location.
+**In short:** Sound Blanket has no accounts and no ads, and it doesn't track you. Your mixes and settings stay on your phone. The app connects to the internet for two things only: to download sounds and to receive app updates. Neither includes your name, email address or location.
 
 ## What stays on your phone
 
@@ -43,16 +43,6 @@ When the app checks for an update, it sends Expo:
 
 Like any request on the internet, it also shows your IP address to Expo. Expo uses this data to deliver updates, to roll them out gradually, and to count installations and failed installs per update for us. Expo processes it on our behalf. It doesn't use the data for advertising, combine it with data from other apps, or sell it. See [Expo's privacy information](https://expo.dev/privacy-explained).
 
-## Crash reports
-
-If the app crashes or runs into a serious error, it may send a crash report to **Sentry**, a service of Functional Software, Inc., so we can find and fix the problem. A report contains:
-
-- what went wrong (the error and where in the app's code it happened)
-- a short log of what the app did just before the error, such as which screen was open
-- technical details about your phone and the app, such as the phone model, Android version, language setting, app version and free memory
-
-The app is set up so that crash reports don't include your IP address, a user ID or any other personal information, and never include screenshots or screen recordings. We use crash reports only to fix bugs. Sentry processes them on our behalf. See [Sentry's privacy policy](https://sentry.io/privacy/).
-
 ## Notifications
 
 On Android 13 and later, the app asks for permission to show notifications. It uses notifications only for the playback controls (play, pause, stop and the sleep timer) on your lock screen and in the notification panel. The app works without this permission, but you won't see those controls. You can change it at any time in your phone's settings.
@@ -79,15 +69,15 @@ If a future version adds ads or in-app purchases, we will update this policy bef
 
 ## Where your data is processed
 
-Expo, Sentry and Cloudflare may process the data described above in the United States and other countries. They are bound by their own data protection terms, including safeguards for international transfers where the law requires them.
+Expo and Cloudflare may process the data described above in the United States and other countries. They are bound by their own data protection terms, including safeguards for international transfers where the law requires them.
 
 ## How long data is kept
 
-Data on your phone stays until you delete it or uninstall the app. The installation ID and request records described under "App updates" are kept by Expo for as long as it needs them to deliver and count updates. Expo deletes the error message it receives after three days. Crash reports are kept by Sentry for a limited period (90 days at most) and then deleted.
+Data on your phone stays until you delete it or uninstall the app. The installation ID and request records described under "App updates" are kept by Expo for as long as it needs them to deliver and count updates. Expo deletes the error message it receives after three days.
 
 ## Your rights
 
-Depending on where you live, you may have the right to ask what data we hold about you, to have it corrected or deleted, or to object to how it is used. Because the app has no accounts and sends no personal information, we usually can't link crash reports or update requests to you. If you'd like to make a request, write to us at the address below and we'll do what we can. You can also stop all of this at any time by uninstalling the app.
+Depending on where you live, you may have the right to ask what data we hold about you, to have it corrected or deleted, or to object to how it is used. Because the app has no accounts and sends no personal information, we usually can't link update requests to you. If you'd like to make a request, write to us at the address below and we'll do what we can. You can also stop all of this at any time by uninstalling the app.
 
 ## Children
 
